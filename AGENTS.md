@@ -152,4 +152,4 @@ Canonical triage roles mapped to repository labels (`needs-triage`, `needs-info`
 
 ### Domain docs
 
-Single-context repository layout (`CONTEXT.md` and `docs/adr/` at the repo root). See `docs/agents/domain.md`.
+Single-context repository layout (`GLOSSARY.md` and `docs/adr/` at the repo root). See `docs/agents/domain.md`.
